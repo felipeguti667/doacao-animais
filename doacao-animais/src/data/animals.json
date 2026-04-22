@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "name": "Thor",
+    "type": "Cachorro",
+    "age": "3 anos",
+    "description": "Um cachorro grande, brincalhão e muito protetor. Adora espaço para correr.",
+    "category": "grande",
+    "images": [
+      "https://images.dog.ceo/breeds/appenzeller/n02107908_3971.jpg",
+      "https://images.dog.ceo/breeds/appenzeller/n02107908_3971.jpg?v=1",
+      "https://images.dog.ceo/breeds/appenzeller/n02107908_3971.jpg?v=2",
+      "https://images.dog.ceo/breeds/appenzeller/n02107908_3971.jpg?v=3"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Luna",
+    "type": "Gato",
+    "age": "1 ano",
+    "description": "Uma gatinha doce, elegante e que adora carinho e ficar no colo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/2bi.jpg",
+      "https://cdn2.thecatapi.com/images/2bi.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/2bi.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/2bi.jpg?v=3"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Pipoca",
+    "type": "Coelho",
+    "age": "6 meses",
+    "description": "Coelhinho muito fofo, adora cenouras e brincar de se esconder.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Bolinha",
+    "type": "Hamster",
+    "age": "3 meses",
+    "description": "Um hamster muito ativo que não para na rodinha.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Nemo",
+    "type": "Peixe Betta",
+    "age": "1 ano",
+    "description": "Um peixinho vermelho majestoso que precisa de um aquário adequado e cuidado.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Max",
+    "type": "Cachorro",
+    "age": "2 anos",
+    "description": "Porte médio, muito dócil, adora passear no parque no fim de tarde.",
+    "category": "médio",
+    "images": [
+      "https://images.dog.ceo/breeds/beagle/n02088364_15877.jpg",
+      "https://images.dog.ceo/breeds/beagle/n02088364_15877.jpg?v=1",
+      "https://images.dog.ceo/breeds/beagle/n02088364_15877.jpg?v=2",
+      "https://images.dog.ceo/breeds/beagle/n02088364_15877.jpg?v=3"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Rex",
+    "type": "Cachorro",
+    "age": "4 anos",
+    "description": "Adora buscar bolinhas e é excelente para guarda de quintal. Muito carinhoso com os donos.",
+    "category": "grande",
+    "images": [
+      "https://images.dog.ceo/breeds/pitbull/louie.jpg",
+      "https://images.dog.ceo/breeds/pitbull/louie.jpg?v=1",
+      "https://images.dog.ceo/breeds/pitbull/louie.jpg?v=2",
+      "https://images.dog.ceo/breeds/pitbull/louie.jpg?v=3"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Mia",
+    "type": "Gato",
+    "age": "2 meses",
+    "description": "Uma filhotinha bagunceira que ama escalar as cortinas.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/2kc.jpg",
+      "https://cdn2.thecatapi.com/images/2kc.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/2kc.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/2kc.jpg?v=3"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Cacau",
+    "type": "Cachorro",
+    "age": "1 ano",
+    "description": "Uma caramelo muito simpática. Perfeita para apartamentos.",
+    "category": "pequeno",
+    "images": [
+      "https://images.dog.ceo/breeds/terrier-norwich/n02094258_2633.jpg",
+      "https://images.dog.ceo/breeds/terrier-norwich/n02094258_2633.jpg?v=1",
+      "https://images.dog.ceo/breeds/terrier-norwich/n02094258_2633.jpg?v=2",
+      "https://images.dog.ceo/breeds/terrier-norwich/n02094258_2633.jpg?v=3"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Paçoca",
+    "type": "Porquinho da Índia",
+    "age": "8 meses",
+    "description": "Adora comer folhas verdes e faz barulhinhos quando está feliz.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1589952283406-b53a7d1347e8?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1589952283406-b53a7d1347e8?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1589952283406-b53a7d1347e8?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1589952283406-b53a7d1347e8?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Simba",
+    "type": "Gato",
+    "age": "3 anos",
+    "description": "Um gato laranja preguiçoso que passa o dia inteiro dormindo no sol.",
+    "category": "médio",
+    "images": [
+      "https://cdn2.thecatapi.com/images/9ar.jpg",
+      "https://cdn2.thecatapi.com/images/9ar.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/9ar.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/9ar.jpg?v=3"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Loro",
+    "type": "Papagaio",
+    "age": "5 anos",
+    "description": "Muito tagarela e inteligente. Precisa de espaço e interação constante.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Chico",
+    "type": "Cachorro",
+    "age": "5 anos",
+    "description": "Um companheiro calmo, ótimo para assistir TV o dia todo no sofá.",
+    "category": "médio",
+    "images": [
+      "https://images.dog.ceo/breeds/sharpei/noel.jpg",
+      "https://images.dog.ceo/breeds/sharpei/noel.jpg?v=1",
+      "https://images.dog.ceo/breeds/sharpei/noel.jpg?v=2",
+      "https://images.dog.ceo/breeds/sharpei/noel.jpg?v=3"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Nina",
+    "type": "Gato",
+    "age": "4 meses",
+    "description": "Muito ativa e curiosa, está sempre descobrindo coisas novas na casa.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/a47.jpg",
+      "https://cdn2.thecatapi.com/images/a47.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/a47.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/a47.jpg?v=3"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Fred",
+    "type": "Cachorro",
+    "age": "7 anos",
+    "description": "Um cão mais velho e amoroso, pronto para uma aposentadoria tranquila e feliz.",
+    "category": "grande",
+    "images": [
+      "https://images.dog.ceo/breeds/pointer-german/n02100236_1634.jpg",
+      "https://images.dog.ceo/breeds/pointer-german/n02100236_1634.jpg?v=1",
+      "https://images.dog.ceo/breeds/pointer-german/n02100236_1634.jpg?v=2",
+      "https://images.dog.ceo/breeds/pointer-german/n02100236_1634.jpg?v=3"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Jade",
+    "type": "Iguana",
+    "age": "2 anos",
+    "description": "Animal exótico e tranquilo. Requer terrário aquecido e dieta específica.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Bella",
+    "type": "Cachorro",
+    "age": "5 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.dog.ceo/breeds/bulldog-boston/n02096585_237.jpg",
+      "https://images.dog.ceo/breeds/bulldog-boston/n02096585_237.jpg?v=1",
+      "https://images.dog.ceo/breeds/bulldog-boston/n02096585_237.jpg?v=2",
+      "https://images.dog.ceo/breeds/bulldog-boston/n02096585_237.jpg?v=3"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Charlie",
+    "type": "Cachorro",
+    "age": "4 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "médio",
+    "images": [
+      "https://images.dog.ceo/breeds/beagle/n02088364_13484.jpg",
+      "https://images.dog.ceo/breeds/beagle/n02088364_13484.jpg?v=1",
+      "https://images.dog.ceo/breeds/beagle/n02088364_13484.jpg?v=2",
+      "https://images.dog.ceo/breeds/beagle/n02088364_13484.jpg?v=3"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Max",
+    "type": "Gato",
+    "age": "1 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/bia.jpg",
+      "https://cdn2.thecatapi.com/images/bia.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/bia.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/bia.jpg?v=3"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Buddy",
+    "type": "Gato",
+    "age": "3 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/d2f.jpg",
+      "https://cdn2.thecatapi.com/images/d2f.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/d2f.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/d2f.jpg?v=3"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Lucy",
+    "type": "Cachorro",
+    "age": "3 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.dog.ceo/breeds/papillon/n02086910_2466.jpg",
+      "https://images.dog.ceo/breeds/papillon/n02086910_2466.jpg?v=1",
+      "https://images.dog.ceo/breeds/papillon/n02086910_2466.jpg?v=2",
+      "https://images.dog.ceo/breeds/papillon/n02086910_2466.jpg?v=3"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Daisy",
+    "type": "Coelho",
+    "age": "4 anos",
+    "description": "Um coelho muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Leo",
+    "type": "Gato",
+    "age": "5 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "médio",
+    "images": [
+      "https://cdn2.thecatapi.com/images/d57.jpg",
+      "https://cdn2.thecatapi.com/images/d57.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/d57.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/d57.jpg?v=3"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Lola",
+    "type": "Gato",
+    "age": "1 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "médio",
+    "images": [
+      "https://cdn2.thecatapi.com/images/d63.jpg",
+      "https://cdn2.thecatapi.com/images/d63.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/d63.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/d63.jpg?v=3"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Milo",
+    "type": "Gato",
+    "age": "2 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/ef9.jpg",
+      "https://cdn2.thecatapi.com/images/ef9.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/ef9.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/ef9.jpg?v=3"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Chloe",
+    "type": "Gato",
+    "age": "4 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/bj8bMPQGK.jpg",
+      "https://cdn2.thecatapi.com/images/bj8bMPQGK.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/bj8bMPQGK.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/bj8bMPQGK.jpg?v=3"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Toby",
+    "type": "Tartaruga",
+    "age": "2 anos",
+    "description": "Um tartaruga muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Rocky",
+    "type": "Gato",
+    "age": "1 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/12a.jpg",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=3"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Sadie",
+    "type": "Pássaro",
+    "age": "1 anos",
+    "description": "Um pássaro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Ruby",
+    "type": "Gato",
+    "age": "5 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/12a.jpg",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=3"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Buster",
+    "type": "Coelho",
+    "age": "2 anos",
+    "description": "Um coelho muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Coco",
+    "type": "Cachorro",
+    "age": "4 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.dog.ceo/breeds/dingo/n02115641_1228.jpg",
+      "https://images.dog.ceo/breeds/dingo/n02115641_1228.jpg?v=1",
+      "https://images.dog.ceo/breeds/dingo/n02115641_1228.jpg?v=2",
+      "https://images.dog.ceo/breeds/dingo/n02115641_1228.jpg?v=3"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Oliver",
+    "type": "Gato",
+    "age": "1 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/12a.jpg",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=3"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Simba",
+    "type": "Iguana",
+    "age": "3 anos",
+    "description": "Um iguana muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Nala",
+    "type": "Iguana",
+    "age": "4 anos",
+    "description": "Um iguana muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Zeus",
+    "type": "Hamster",
+    "age": "1 anos",
+    "description": "Um hamster muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Apollo",
+    "type": "Tartaruga",
+    "age": "4 anos",
+    "description": "Um tartaruga muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Roxy",
+    "type": "Cachorro",
+    "age": "5 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "grande",
+    "images": [
+      "https://images.dog.ceo/breeds/spaniel-welsh/n02102177_1022.jpg",
+      "https://images.dog.ceo/breeds/spaniel-welsh/n02102177_1022.jpg?v=1",
+      "https://images.dog.ceo/breeds/spaniel-welsh/n02102177_1022.jpg?v=2",
+      "https://images.dog.ceo/breeds/spaniel-welsh/n02102177_1022.jpg?v=3"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Pepper",
+    "type": "Coelho",
+    "age": "4 anos",
+    "description": "Um coelho muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Maggie",
+    "type": "Gato",
+    "age": "1 anos",
+    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://cdn2.thecatapi.com/images/12a.jpg",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=1",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=2",
+      "https://cdn2.thecatapi.com/images/12a.jpg?v=3"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Oreo",
+    "type": "Cachorro",
+    "age": "2 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "médio",
+    "images": [
+      "https://images.dog.ceo/breeds/terrier-australian/n02096294_4925.jpg",
+      "https://images.dog.ceo/breeds/terrier-australian/n02096294_4925.jpg?v=1",
+      "https://images.dog.ceo/breeds/terrier-australian/n02096294_4925.jpg?v=2",
+      "https://images.dog.ceo/breeds/terrier-australian/n02096294_4925.jpg?v=3"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Gizmo",
+    "type": "Cachorro",
+    "age": "4 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "médio",
+    "images": [
+      "https://images.dog.ceo/breeds/terrier-australian/n02096294_6995.jpg",
+      "https://images.dog.ceo/breeds/terrier-australian/n02096294_6995.jpg?v=1",
+      "https://images.dog.ceo/breeds/terrier-australian/n02096294_6995.jpg?v=2",
+      "https://images.dog.ceo/breeds/terrier-australian/n02096294_6995.jpg?v=3"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Peanut",
+    "type": "Coelho",
+    "age": "1 anos",
+    "description": "Um coelho muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1518796745738-41048802f99a?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Diesel",
+    "type": "Cachorro",
+    "age": "2 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.dog.ceo/breeds/leonberg/n02111129_3770.jpg",
+      "https://images.dog.ceo/breeds/leonberg/n02111129_3770.jpg?v=1",
+      "https://images.dog.ceo/breeds/leonberg/n02111129_3770.jpg?v=2",
+      "https://images.dog.ceo/breeds/leonberg/n02111129_3770.jpg?v=3"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Zoe",
+    "type": "Cachorro",
+    "age": "5 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.dog.ceo/breeds/kuvasz/n02104029_2246.jpg",
+      "https://images.dog.ceo/breeds/kuvasz/n02104029_2246.jpg?v=1",
+      "https://images.dog.ceo/breeds/kuvasz/n02104029_2246.jpg?v=2",
+      "https://images.dog.ceo/breeds/kuvasz/n02104029_2246.jpg?v=3"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Sam",
+    "type": "Cachorro",
+    "age": "2 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "grande",
+    "images": [
+      "https://images.dog.ceo/breeds/mountain-bernese/n02107683_1417.jpg",
+      "https://images.dog.ceo/breeds/mountain-bernese/n02107683_1417.jpg?v=1",
+      "https://images.dog.ceo/breeds/mountain-bernese/n02107683_1417.jpg?v=2",
+      "https://images.dog.ceo/breeds/mountain-bernese/n02107683_1417.jpg?v=3"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Bruno",
+    "type": "Pássaro",
+    "age": "4 anos",
+    "description": "Um pássaro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Lilly",
+    "type": "Coelho",
+    "age": "1 anos",
+    "description": "Um coelho muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Romeo",
+    "type": "Tartaruga",
+    "age": "4 anos",
+    "description": "Um tartaruga muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "pequeno",
+    "images": [
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=1",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=2",
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=3"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Fiona",
+    "type": "Cachorro",
+    "age": "3 anos",
+    "description": "Um cachorro muito especial esperando por uma família amorosa e lar definitivo.",
+    "category": "médio",
+    "images": [
+      "https://images.dog.ceo/breeds/sharpei/noel.jpg",
+      "https://images.dog.ceo/breeds/sharpei/noel.jpg?v=1",
+      "https://images.dog.ceo/breeds/sharpei/noel.jpg?v=2",
+      "https://images.dog.ceo/breeds/sharpei/noel.jpg?v=3"
+    ]
+  }
+]

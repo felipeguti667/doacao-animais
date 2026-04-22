@@ -1,0 +1,27 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.mainContent {
+  flex: 1;
+  margin-left: 250px; /* corresponds to open sidebar width */
+  transition: var(--transition);
+  padding: 2rem;
+}
+
+/* We don't dynamically adjust margin for the closed state via props here to keep it simple, 
+   but ideally we would sync state between Sidebar and Layout.
+   For now, standard left margin is good enough. */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    margin-left: 0;
+    padding-top: 4rem; /* For the mobile toggle button */
+  }
+}
