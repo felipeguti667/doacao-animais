@@ -43,34 +43,6 @@
   },
   {
     "id": 4,
-    "name": "Bolinha",
-    "type": "Hamster",
-    "age": "3 meses",
-    "description": "Um hamster muito ativo que não para na rodinha.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 5,
-    "name": "Nemo",
-    "type": "Peixe Betta",
-    "age": "1 ano",
-    "description": "Um peixinho vermelho majestoso que precisa de um aquário adequado e cuidado.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 6,
     "name": "Max",
     "type": "Cachorro",
     "age": "2 anos",
@@ -84,7 +56,7 @@
     ]
   },
   {
-    "id": 7,
+    "id": 5,
     "name": "Rex",
     "type": "Cachorro",
     "age": "4 anos",
@@ -98,7 +70,7 @@
     ]
   },
   {
-    "id": 8,
+    "id": 6,
     "name": "Mia",
     "type": "Gato",
     "age": "2 meses",
@@ -112,7 +84,7 @@
     ]
   },
   {
-    "id": 9,
+    "id": 7,
     "name": "Cacau",
     "type": "Cachorro",
     "age": "1 ano",
@@ -126,7 +98,7 @@
     ]
   },
   {
-    "id": 10,
+    "id": 8,
     "name": "Paçoca",
     "type": "Porquinho da Índia",
     "age": "8 meses",
@@ -140,7 +112,7 @@
     ]
   },
   {
-    "id": 11,
+    "id": 9,
     "name": "Simba",
     "type": "Gato",
     "age": "3 anos",
@@ -154,21 +126,7 @@
     ]
   },
   {
-    "id": 12,
-    "name": "Loro",
-    "type": "Papagaio",
-    "age": "5 anos",
-    "description": "Muito tagarela e inteligente. Precisa de espaço e interação constante.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 13,
+    "id": 10,
     "name": "Chico",
     "type": "Cachorro",
     "age": "5 anos",
@@ -182,7 +140,7 @@
     ]
   },
   {
-    "id": 14,
+    "id": 11,
     "name": "Nina",
     "type": "Gato",
     "age": "4 meses",
@@ -196,7 +154,7 @@
     ]
   },
   {
-    "id": 15,
+    "id": 12,
     "name": "Fred",
     "type": "Cachorro",
     "age": "7 anos",
@@ -210,21 +168,7 @@
     ]
   },
   {
-    "id": 16,
-    "name": "Jade",
-    "type": "Iguana",
-    "age": "2 anos",
-    "description": "Animal exótico e tranquilo. Requer terrário aquecido e dieta específica.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 17,
+    "id": 13,
     "name": "Bella",
     "type": "Cachorro",
     "age": "5 anos",
@@ -238,7 +182,7 @@
     ]
   },
   {
-    "id": 18,
+    "id": 14,
     "name": "Charlie",
     "type": "Cachorro",
     "age": "4 anos",
@@ -252,7 +196,7 @@
     ]
   },
   {
-    "id": 19,
+    "id": 15,
     "name": "Max",
     "type": "Gato",
     "age": "1 anos",
@@ -266,7 +210,7 @@
     ]
   },
   {
-    "id": 20,
+    "id": 16,
     "name": "Buddy",
     "type": "Gato",
     "age": "3 anos",
@@ -280,7 +224,7 @@
     ]
   },
   {
-    "id": 21,
+    "id": 17,
     "name": "Lucy",
     "type": "Cachorro",
     "age": "3 anos",
@@ -294,21 +238,7 @@
     ]
   },
   {
-    "id": 22,
-    "name": "Daisy",
-    "type": "Coelho",
-    "age": "4 anos",
-    "description": "Um coelho muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 23,
+    "id": 18,
     "name": "Leo",
     "type": "Gato",
     "age": "5 anos",
@@ -322,7 +252,7 @@
     ]
   },
   {
-    "id": 24,
+    "id": 19,
     "name": "Lola",
     "type": "Gato",
     "age": "1 anos",
@@ -336,7 +266,7 @@
     ]
   },
   {
-    "id": 25,
+    "id": 20,
     "name": "Milo",
     "type": "Gato",
     "age": "2 anos",
@@ -350,7 +280,7 @@
     ]
   },
   {
-    "id": 26,
+    "id": 21,
     "name": "Chloe",
     "type": "Gato",
     "age": "4 anos",
@@ -364,7 +294,7 @@
     ]
   },
   {
-    "id": 27,
+    "id": 22,
     "name": "Toby",
     "type": "Tartaruga",
     "age": "2 anos",
@@ -378,7 +308,7 @@
     ]
   },
   {
-    "id": 28,
+    "id": 23,
     "name": "Rocky",
     "type": "Gato",
     "age": "1 anos",
@@ -392,35 +322,7 @@
     ]
   },
   {
-    "id": 29,
-    "name": "Sadie",
-    "type": "Pássaro",
-    "age": "1 anos",
-    "description": "Um pássaro muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 30,
-    "name": "Ruby",
-    "type": "Gato",
-    "age": "5 anos",
-    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://cdn2.thecatapi.com/images/12a.jpg",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=1",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=2",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=3"
-    ]
-  },
-  {
-    "id": 31,
+    "id": 24,
     "name": "Buster",
     "type": "Coelho",
     "age": "2 anos",
@@ -434,7 +336,7 @@
     ]
   },
   {
-    "id": 32,
+    "id": 25,
     "name": "Coco",
     "type": "Cachorro",
     "age": "4 anos",
@@ -448,63 +350,7 @@
     ]
   },
   {
-    "id": 33,
-    "name": "Oliver",
-    "type": "Gato",
-    "age": "1 anos",
-    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://cdn2.thecatapi.com/images/12a.jpg",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=1",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=2",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=3"
-    ]
-  },
-  {
-    "id": 34,
-    "name": "Simba",
-    "type": "Iguana",
-    "age": "3 anos",
-    "description": "Um iguana muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 35,
-    "name": "Nala",
-    "type": "Iguana",
-    "age": "4 anos",
-    "description": "Um iguana muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1565507158-b64ce025fb35?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 36,
-    "name": "Zeus",
-    "type": "Hamster",
-    "age": "1 anos",
-    "description": "Um hamster muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1425082661705-1834bfd08dca?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 37,
+    "id": 26,
     "name": "Apollo",
     "type": "Tartaruga",
     "age": "4 anos",
@@ -518,7 +364,7 @@
     ]
   },
   {
-    "id": 38,
+    "id": 27,
     "name": "Roxy",
     "type": "Cachorro",
     "age": "5 anos",
@@ -532,7 +378,7 @@
     ]
   },
   {
-    "id": 39,
+    "id": 28,
     "name": "Pepper",
     "type": "Coelho",
     "age": "4 anos",
@@ -546,21 +392,7 @@
     ]
   },
   {
-    "id": 40,
-    "name": "Maggie",
-    "type": "Gato",
-    "age": "1 anos",
-    "description": "Um gato muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://cdn2.thecatapi.com/images/12a.jpg",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=1",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=2",
-      "https://cdn2.thecatapi.com/images/12a.jpg?v=3"
-    ]
-  },
-  {
-    "id": 41,
+    "id": 29,
     "name": "Oreo",
     "type": "Cachorro",
     "age": "2 anos",
@@ -574,7 +406,7 @@
     ]
   },
   {
-    "id": 42,
+    "id": 30,
     "name": "Gizmo",
     "type": "Cachorro",
     "age": "4 anos",
@@ -588,7 +420,7 @@
     ]
   },
   {
-    "id": 43,
+    "id": 31,
     "name": "Peanut",
     "type": "Coelho",
     "age": "1 anos",
@@ -602,7 +434,7 @@
     ]
   },
   {
-    "id": 44,
+    "id": 32,
     "name": "Diesel",
     "type": "Cachorro",
     "age": "2 anos",
@@ -616,7 +448,7 @@
     ]
   },
   {
-    "id": 45,
+    "id": 33,
     "name": "Zoe",
     "type": "Cachorro",
     "age": "5 anos",
@@ -630,7 +462,7 @@
     ]
   },
   {
-    "id": 46,
+    "id": 34,
     "name": "Sam",
     "type": "Cachorro",
     "age": "2 anos",
@@ -644,49 +476,7 @@
     ]
   },
   {
-    "id": 47,
-    "name": "Bruno",
-    "type": "Pássaro",
-    "age": "4 anos",
-    "description": "Um pássaro muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1552728089-571ebdcd43e3?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 48,
-    "name": "Lilly",
-    "type": "Coelho",
-    "age": "1 anos",
-    "description": "Um coelho muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1585110396000-c9fd4568c18c?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 49,
-    "name": "Romeo",
-    "type": "Tartaruga",
-    "age": "4 anos",
-    "description": "Um tartaruga muito especial esperando por uma família amorosa e lar definitivo.",
-    "category": "pequeno",
-    "images": [
-      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=1",
-      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=2",
-      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=400&q=80&v=3"
-    ]
-  },
-  {
-    "id": 50,
+    "id": 35,
     "name": "Fiona",
     "type": "Cachorro",
     "age": "3 anos",
